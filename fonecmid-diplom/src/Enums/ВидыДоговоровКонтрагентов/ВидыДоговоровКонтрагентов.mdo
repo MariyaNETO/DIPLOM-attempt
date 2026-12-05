@@ -26,4 +26,11 @@
       <value>Покупатель</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="d5afd948-f720-42bf-98bb-3e65865c80d9">
+    <name>ВКМ_АбоненскоеОбслуживание</name>
+    <synonym>
+      <key>ru</key>
+      <value>ВКМ абоненское обслуживание</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>
