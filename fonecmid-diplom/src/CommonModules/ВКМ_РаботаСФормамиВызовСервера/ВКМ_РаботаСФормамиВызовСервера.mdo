@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="77071a6b-790f-4e02-88b9-1911d5fd0045">
+  <name>ВКМ_РаботаСФормамиВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ работа с формами</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>
