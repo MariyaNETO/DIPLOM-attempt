@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="017a7426-cfa2-4f96-b972-02b31c40b32a">
+  <producedTypes>
+    <selectionType typeId="e0f557d2-cfac-479a-934b-3c6e23d7a62d" valueTypeId="79df7f02-7b93-4669-b0c2-f7fd0ba457e1"/>
+    <listType typeId="6f3c2641-f308-4bd6-847d-3c790a98c146" valueTypeId="ccf8caa5-f93f-4308-8788-856845ed3060"/>
+    <managerType typeId="7d9821a5-2298-4a86-b48b-a62c98d690df" valueTypeId="14c05926-56b5-460a-b6f3-6f37180474cd"/>
+    <recordSetType typeId="daf5f8a0-6090-449a-a4ba-45c5571399c6" valueTypeId="ca347cd6-b806-499e-bc86-12874c2d5d37"/>
+    <recordKeyType typeId="67c1e30b-abbf-44a8-8877-52b9ed34bdcb" valueTypeId="d82896c7-b17d-4162-a42e-f804a0f9e1c1"/>
+    <recordType typeId="701c6043-ecfa-4a57-ba5a-733655a21dff" valueTypeId="a2a25541-ef7a-45be-b685-2f5f4e75a860"/>
+    <recalcsType typeId="9f1d8ab2-6af0-4cc2-aec5-fb9d1f6cec36" valueTypeId="a794982b-8254-467d-8210-56f104411b33"/>
+  </producedTypes>
+  <name>ВКМ_ДополнительныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <listPresentation>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </listPresentation>
+  <resources uuid="b3dee519-939a-4e5d-b66f-c881a287c3c0">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="c5380b12-ed79-4af1-985a-e0f65a5fbf30">
+    <name>ПроцентПремии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент премии</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="65af3f5e-e099-4616-9a91-35bdeac5adfe">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

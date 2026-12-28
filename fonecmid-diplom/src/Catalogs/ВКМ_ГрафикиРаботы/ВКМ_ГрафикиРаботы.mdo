@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0354c36c-8d7d-4cd5-ac49-5603a2f0cadc">
+  <producedTypes>
+    <objectType typeId="76f773e0-eac9-44f7-b6be-e431e9aa4dd6" valueTypeId="9452f9a6-b3e5-4e15-b715-2653bd47133f"/>
+    <refType typeId="3a4e9263-a6db-483a-9c35-32219fe04815" valueTypeId="7ce0a4fd-d834-4b9b-863b-2f60626a9c38"/>
+    <selectionType typeId="8f067379-ccbd-448d-ab5c-d65dadf78b58" valueTypeId="e9ef770e-8cec-4d20-8e41-fca16ab1674c"/>
+    <listType typeId="85fe4786-4119-43d9-88ae-6605b2f28b05" valueTypeId="16cd6279-f8fe-4188-a5fb-8e37fc76179f"/>
+    <managerType typeId="945bfb75-b2f9-411c-b049-086807e1c5c0" valueTypeId="add7e10f-1958-46c4-93ac-f6576a8cc79c"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикиРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_ГрафикиРаботы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВКМ_ГрафикиРаботы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики Работы</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

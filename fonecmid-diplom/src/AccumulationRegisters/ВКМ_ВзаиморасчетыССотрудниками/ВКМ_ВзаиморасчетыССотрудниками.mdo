@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96bea31e-dc64-43b3-a536-1e9e1c2a9d54">
+  <producedTypes>
+    <selectionType typeId="ff7c7870-198f-424b-ac50-4cff9f5028ad" valueTypeId="00b342bb-2fb0-43fc-9af0-1d79a00fb5bf"/>
+    <listType typeId="bce212c7-eef9-4106-9420-a5c6884a97f1" valueTypeId="af4a8bdd-53af-43c5-9151-6690be93814f"/>
+    <managerType typeId="bd1b06d0-069e-42ff-8319-44228c285244" valueTypeId="294d15ee-b3b4-43ce-8a65-7c0f6de00f3f"/>
+    <recordSetType typeId="3b712173-f4b0-4521-a834-134cb7147ee2" valueTypeId="c61953b8-78ae-42cb-8361-18519985c8a9"/>
+    <recordKeyType typeId="681e515d-7e17-4a10-873c-e36780cfc9ee" valueTypeId="5ba189db-b1c2-41e9-be3b-b3bb6d01844a"/>
+    <recordType typeId="71293dc6-e54a-4303-a364-30abb4c34a04" valueTypeId="84f4085e-a825-4333-9ef1-acf5a6127244"/>
+  </producedTypes>
+  <name>ВКМ_ВзаиморасчетыССотрудниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с сотрудниками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Взаиморасчеты с сотрудниками</value>
+  </listPresentation>
+  <resources uuid="b17742ed-a4d5-4bf0-858e-213f04299748">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="8494f705-50a5-474c-a887-59b23cb16e59">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="43eb6e5c-358f-4c45-b2b4-c4211e92baef">
+    <name>ВидРасчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид расчета</value>
+    </synonym>
+    <type>
+      <types>ChartOfCalculationTypesRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
